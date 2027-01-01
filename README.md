@@ -89,7 +89,11 @@ My focus is on understanding business goals, reaching relevant audiences, buildi
 
 ### SEO and Analytics
 <p>
-<img src="https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console"/>
+<img src="https://img.shields.io/badge/Google_Search_Console-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Google Search Console"/> export const metadata = {
+  verification: {
+    google: "RcpnUc9aeelJwC_SutihRsXd0LHy8UWZXnXBqdIfgHA",
+  },
+};
 <img src="https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Google Analytics"/>
 <img src="https://img.shields.io/badge/Ahrefs-FF8C00?style=for-the-badge" alt="Ahrefs"/>
 <img src="https://img.shields.io/badge/Semrush-FF642D?style=for-the-badge" alt="Semrush"/>
