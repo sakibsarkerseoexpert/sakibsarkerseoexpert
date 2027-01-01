@@ -150,11 +150,11 @@ To help businesses build sustainable online visibility by combining technical SE
 
 My professional work focuses on practical SEO challenges and measurable business objectives.
 
-- **E-commerce SEO:** Improving product discovery and organic search performance.
-- **Local SEO:** Helping service businesses improve local search visibility.
-- **Technical SEO:** Finding and resolving crawling, indexing, and website performance issues.
-- **AI Search:** Improving content structure, entities, and AI search discoverability.
-- **YouTube SEO:** Improving video discoverability through strategic optimization.
+- 🛍️ **E-commerce SEO:** Improving product discovery and organic search performance.
+- 🏡 **Local SEO:** Helping service businesses improve local search visibility.
+- 💻 **Technical SEO:** Finding and resolving crawling, indexing, and website performance issues.
+- 🤖 **AI Search:** Improving content structure, entities, and AI search discoverability.
+- 🎬 **YouTube SEO:** Improving video discoverability through strategic optimization.
 
 Explore my websites for more information about my work:
 
@@ -163,22 +163,22 @@ Explore my websites for more information about my work:
 
 ## 💡 My Professional Principles
 
-- Business growth over vanity metrics.
-- Search intent over keyword stuffing.
-- Data-driven decisions over assumptions.
-- Quality and relevance over backlink quantity.
-- Sustainable SEO over short-term tricks.
-- Transparency and measurable progress.
-- Continuous learning and adapting to search evolution.
+- 🎯 Business growth over vanity metrics.
+- 🔍 Search intent over keyword stuffing.
+- 📊 Data-driven decisions over assumptions.
+- ⭐ Quality and relevance over backlink quantity.
+- 🌱 Sustainable SEO over short-term tricks.
+- 🤝 Transparency and measurable progress.
+- 🧠 Continuous learning and adapting to search evolution.
 
 ## 📚 Areas of Continuous Learning
 
-- Search engine algorithm developments
-- AI-powered search and generative experiences
-- Semantic SEO and entity relationships
-- Core Web Vitals and website performance
-- Search analytics and performance measurement
-- Technical SEO and website accessibility
+- 🚀 Search engine algorithm developments
+- 🤖 AI-powered search and generative experiences
+- 🧩 Semantic SEO and entity relationships
+- ⚡ Core Web Vitals and website performance
+- 📊 Search analytics and performance measurement
+- 🔐 Technical SEO and website accessibility
 
 ## 🌐 Connect With Me
 
@@ -201,3 +201,8 @@ I'm always interested in connecting with business owners, founders, marketing pr
 &#x20; \<br/>\<br/>
 &#x20; \<i>Building visibility. Creating opportunities. Driving organic growth.\</i>
 \</p>
+export const metadata = {
+  verification: {
+    google: "RcpnUc9aeelJwC_SutihRsXd0LHy8UWZXnXBqdIfgHA",
+  },
+};
