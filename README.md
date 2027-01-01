@@ -169,4 +169,6 @@ I'm open to connecting with business owners, entrepreneurs, founders, marketing 
 <br/><br/>
 <em>Think Strategically. Market Smarter. Grow Sustainably.</em>
 </p>
+
+
 <meta name="google-site-verification" content="RcpnUc9aeelJwC_SutihRsXd0LHy8UWZXnXBqdIfgHA" />
